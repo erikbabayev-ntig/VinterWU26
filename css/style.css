@@ -15,7 +15,7 @@
 :root {
     --MainColor: rgb(220,54,65);
     --BGColor: rgb(16, 16, 16);
-    --TertColor: rgb(204, 206, 196);
+    --TertColor: rgb(202, 195, 181);
 }
 
 header {
@@ -38,7 +38,34 @@ nav {
 footer {
     background-color: var(--MainColor);
     grid-area: ft;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap:20px
 }
+
+.footcolumn1 {
+    grid-area: footercolumn1;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+
+.footcolumn2 {
+    grid-area: footercolumn2;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+
+.footcolumn3 {
+    grid-area: footercolumn3;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+
 
 .headlink h1 {
     color: var(--MainColor);
@@ -50,6 +77,10 @@ footer {
     background-color:transparent;
     grid-area: hdlk;
     align-items: center;
+    display: flex;
+    justify-content: flex-start;
+    gap: 15px;
+
 }
 
 
@@ -151,12 +182,26 @@ a {
 
 #herologo {
     width: 100%;
-    background-image: url(../img/pizza1.avif);
-    height: 700px;
+    background-image: url(../img/pizza-restaurant-design.jpg);
+    height: 600px;
 }
 
+#herolinks {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-left:50px;
+}
 
-
+#herolinks a {
+    border-radius:  20px;
+    padding: 15px;
+    width:150px;
+    margin-top: 20px;
+    margin-left:130px;
+    text-align:center;
+}
 
 .filler {
     background-color: var(--MainColor);
@@ -178,6 +223,49 @@ a {
 .infocard {
     padding: 10px;
     background-image: url(../img/pizza1.avif);
+    -webkit-mask-image:-webkit-gradient(linear, left top, left bottom, from(rgba(0,0,0,1)), to(rgba(0,0,0,0)));
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,1), rgba(0,0,0,0));
     height: 400px;
     width: 400px;
+}
+
+.companylogo {
+    width: 50px;
+    height: 50px;
+}
+
+ h3 {
+    background-color: var(--MainColor);
+    padding: 10px;
+  }
+
+.about_section1, .about_section2 {
+    background-color: var(--TertColor);
+   
+    p {
+        padding: 20px;
+       color: var(--BGColor); 
+    }
+}
+
+h2 {
+    color: var(--MainColor);
+    border-radius: 5px;
+    padding:10px
+}
+
+#herolinks p {
+    background-color: var(--MainColor);
+    padding:5px;
+    width: 250px;
+    margin-left:80px;
+    text-align:center;
+}
+
+#pizzaimage {
+    right:80px;
+    top: 120px;
+    width: 500px;
+    height: 500px;
+    position: absolute;
 }
